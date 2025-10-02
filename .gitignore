@@ -1,6 +1,7 @@
-test/test/*.mp4
+test/
 *.mp4
 *.mkv
 *.mov
 videos/
 
+token.json
